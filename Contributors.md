@@ -77,6 +77,7 @@
 - [Alice-Chxn](https://github.com/alicechan-dev)
  [Vishal Rathod](https://github.com/theboogyman15)
 - [Shyam Chavda](https://github.com/ShyamChavda005)
+- [chenxi-del](https://github.com/chenxi-del)
 - [JN Gonzales](https://github.com/jngonzales)
 - [Aman Jha](https://github.com/ajha19) 
 - [Djora](https://github.com/GiggityGGit)
